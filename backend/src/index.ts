@@ -4,9 +4,8 @@ import cors from "cors";
 import authRoutes from "./routes/auth.routes";
 import feedbackRoutes from "./routes/feedback.routes";
 
-const app = express(); // ✅ app must be created FIRST
+const app = express();
 
-// Global middleware
 app.use(cors());
 app.use(express.json());
 
